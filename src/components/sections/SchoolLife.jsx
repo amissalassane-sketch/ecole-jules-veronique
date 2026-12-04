@@ -4,6 +4,8 @@ import Eyebrow from '../ui/Eyebrow'
 import Card from '../ui/Card'
 import IconTile from '../ui/IconTile'
 import Divider from '../ui/Divider'
+import Photo from '../ui/Photo'
+import { classroomGallery } from '../../data/photos'
 import ScrollReveal from '../animations/ScrollReveal'
 import { activities } from '../../data/activities'
 import { facilities } from '../../data/facilities'
@@ -38,6 +40,17 @@ export default function SchoolLife() {
             {t.studentLife.title}
           </h2>
         </div>
+      </ScrollReveal>
+
+      {/* ── Classrooms: 4 photos, 2 × 2 on phones, one row from 640 px ── */}
+      <ScrollReveal delay={0.08} className="mt-8 md:mt-10">
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+          {classroomGallery.map((p) => (
+            <li key={p.src}>
+              <Photo photo={p} sizes="(min-width: 640px) 25vw, 50vw" className="aspect-[4/5] rounded-md" />
+            </li>
+          ))}
+        </ul>
       </ScrollReveal>
 
       {/* ── Activities by cycle: 2 columns, H4 + list, no cards ── */}

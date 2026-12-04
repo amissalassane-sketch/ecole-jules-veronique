@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, Phone, MessageCircle } from 'lucide-react'
+import { X, Phone, MessageCircle, Clock } from 'lucide-react'
 import Button from '../ui/Button'
 import Logo from '../ui/Logo'
 import SectionLink from '../ui/SectionLink'
@@ -111,6 +111,10 @@ export default function MobileMenu({ open, onClose, links, triggerRef, id }) {
             </nav>
 
             <div className="container-page mt-auto pt-8 pb-safe">
+              <p className="mb-4 flex items-center gap-2 text-body-sm text-text-2">
+                <Clock size={16} strokeWidth={1.75} className="shrink-0 text-text-3" aria-hidden="true" />
+                <span><span className="sr-only">{t.footer.openHoursLabel}{'\u00a0: '}</span>{t.footer.openHours}</span>
+              </p>
               <Button variant="primary" size="lg" to="/registration" className="w-full" onClick={onClose}>
                 {t.nav.enroll}
               </Button>

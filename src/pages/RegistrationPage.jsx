@@ -344,8 +344,7 @@ function JourneyPanel({ t, step, labels }) {
                 {done ? <Check size={14} strokeWidth={3} /> : index + 1}
               </span>
               <span className={cn('text-caption sm:text-body-sm leading-tight', active && 'font-semibold')}>
-                <span className="lg:hidden">{t.stepLabelsShort[index]}</span>
-                <span className="hidden lg:inline">{label}</span>
+                {label}
               </span>
             </li>
           )

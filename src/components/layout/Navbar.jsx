@@ -26,11 +26,15 @@ const NAV_LINKS = [
   { href: '#contact', key: 'contact' },
 ]
 
+/* The mobile menu has room for the FAQ too. */
+const MENU_LINKS = [...NAV_LINKS.slice(0, 4), { href: '#faq', key: 'faq' }, NAV_LINKS[4]]
+
 export default function Navbar() {
   const t = useT()
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [showBottomBar, setShowBottomBar] = useState(true)
+  const [heroCtasVisible, setHeroCtasVisible] = useState(false)
   const [activeHash, setActiveHash] = useState('')
   const triggerRef = useRef(null)
   const location = useLocation()
@@ -72,6 +76,19 @@ export default function Navbar() {
     update()
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
+
+  /* ── The hero shows its own « Préinscrire » button: the fixed bar waits
+     until it has scrolled away, so the first screen never shows it twice. ── */
+  useEffect(() => {
+    const ctas = isHome ? document.getElementById('hero-ctas') : null
+    if (!ctas || typeof IntersectionObserver === 'undefined') {
+      setHeroCtasVisible(false)
+      return
+    }
+    const observer = new IntersectionObserver(([entry]) => setHeroCtasVisible(entry.isIntersecting))
+    observer.observe(ctas)
+    return () => observer.disconnect()
+  }, [isHome])
 
   /* ── Active section (gold rule under the current link) ── */
   useEffect(() => {
@@ -232,11 +249,11 @@ export default function Navbar() {
         id="mobile-menu"
         open={mobileOpen}
         onClose={closeMenu}
-        links={NAV_LINKS}
+        links={MENU_LINKS}
         triggerRef={triggerRef}
       />
 
-      {!isRegistration && <MobileCtaBar show={showBottomBar && !mobileOpen} />}
+      {!isRegistration && <MobileCtaBar show={showBottomBar && !mobileOpen && !heroCtasVisible} />}
     </>
   )
 }

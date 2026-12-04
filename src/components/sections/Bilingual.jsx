@@ -7,7 +7,7 @@ import Divider from '../ui/Divider'
 import ScrollReveal from '../animations/ScrollReveal'
 import { bilingualSchedule } from '../../data/schedule'
 import { useT } from '../../hooks/useT'
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 import { cn } from '../../utils/cn'
 
 /**

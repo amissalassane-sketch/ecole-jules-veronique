@@ -1,5 +1,5 @@
 import { cn } from '../../utils/cn'
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 
 /**
  * Photo — a school photo from data/photos.js: responsive WebP (srcSet),

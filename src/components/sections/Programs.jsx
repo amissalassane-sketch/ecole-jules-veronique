@@ -10,7 +10,7 @@ import ScrollReveal from '../animations/ScrollReveal'
 import { useMediaQuery } from '../../hooks/useMediaQuery'
 import { programs, getProgramDescription, getProgramObjectives, getProgramName, getProgramSchedule, getGradeLabel } from '../../data/programs'
 import { useT } from '../../hooks/useT'
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 
 /**
  * Programmes — DS V2 §08 type S5 "Program Showcase" (blueprint §17 row 4).

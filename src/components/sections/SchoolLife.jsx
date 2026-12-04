@@ -10,7 +10,7 @@ import ScrollReveal from '../animations/ScrollReveal'
 import { activities } from '../../data/activities'
 import { facilities } from '../../data/facilities'
 import { useT } from '../../hooks/useT'
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 
 /**
  * Vie scolaire & cadre — DS V2 §08 S2 + S4 (blueprint §17 row 6).

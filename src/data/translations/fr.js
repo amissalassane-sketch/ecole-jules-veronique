@@ -1,7 +1,7 @@
 const fr = {
   meta: {
     title: 'École bilingue Jules & Véronique · Maternelle et primaire à Ouèdo, Abomey-Calavi',
-    description: 'École maternelle et primaire bilingue français-anglais à Ouèdo (Abomey-Calavi), de la crèche au CM2. Programmes, admission et préinscription 2026–2027.',
+    description: 'École maternelle et primaire bilingue français-anglais à Ouèdo (Abomey-Calavi), de la crèche au CM2. Programmes, admission et préinscription 2026-2027.',
   },
   nav: {
     school: 'L’école',
@@ -32,8 +32,8 @@ const fr = {
     levelsValue: 'Crèche à CM2',
     languagesLabel: 'Enseignement',
     languagesValue: 'Français et anglais',
-    hoursLabel: 'Classes, lun.–ven.',
-    hoursValue: '8h00–16h00',
+    hoursLabel: 'Classes, lun.-ven.',
+    hoursValue: '8h00 à 16h00',
     yearLabel: 'Année scolaire',
     bilingual: '50 % français / 50 % anglais',
   },
@@ -210,7 +210,7 @@ const fr = {
     tuitionFees: 'Frais scolaires',
     faqLink: 'FAQ',
     language: 'Langue',
-    openHours: 'Ouvert 7h00–18h30',
+    openHours: 'Ouvert 7h00 à 18h30',
     openHoursLabel: 'Horaires d’ouverture',
     callsTag: 'Appels',
     whatsappTag: 'WhatsApp',

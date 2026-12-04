@@ -6,8 +6,8 @@ export const school = {
   officialName: 'École Bilingue Jules & Véronique International School',
   shortName: 'Jules & Véronique',
   tagline: 'Français et anglais à parts égales.',
-  foundingYear: '2025–2026',
-  schoolYear: '2026–2027',
+  foundingYear: '2025-2026',
+  schoolYear: '2026-2027',
 
   description:
     'L’École Maternelle et Primaire Bilingue Jules et Véronique accueille les enfants de la maternelle au CM2. Elle propose une éducation bilingue français-anglais fondée sur l’excellence, la discipline et les valeurs, sous le patronage de Saint Augustin.',
@@ -25,10 +25,10 @@ export const school = {
   email: 'contactecolejv@gmail.com',
 
   openingHours: {
-    label: '7h00–18h30',
-    weekdays: '7h00–18h30',
+    label: '7h00 à 18h30',
+    weekdays: '7h00 à 18h30',
   },
-  classHours: '8h00–16h00, du lundi au vendredi',
+  classHours: '8h00 à 16h00, du lundi au vendredi',
 
   languages: ['Français', 'English'],
   languagesEn: ['French', 'English'],

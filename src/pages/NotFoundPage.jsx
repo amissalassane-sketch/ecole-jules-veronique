@@ -1,4 +1,5 @@
 import Navbar from '../components/layout/Navbar'
+import { usePageMeta } from '../hooks/usePageMeta'
 import Footer from '../components/layout/Footer'
 import Button from '../components/ui/Button'
 import Logo from '../components/ui/Logo'
@@ -7,6 +8,7 @@ import { useT } from '../hooks/useT'
 /* Any unknown address (old link, typo): say so plainly and offer the two
    destinations a parent is looking for. */
 export default function NotFoundPage() {
+  usePageMeta('notFound')
   const t = useT().notFound
   return (
     <>

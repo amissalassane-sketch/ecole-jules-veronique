@@ -233,7 +233,6 @@ export default function Navbar() {
         open={mobileOpen}
         onClose={closeMenu}
         links={NAV_LINKS}
-        isHome={isHome}
         triggerRef={triggerRef}
       />
 

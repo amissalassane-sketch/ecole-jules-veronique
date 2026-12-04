@@ -6,7 +6,7 @@ import Card from '../ui/Card'
 import ScrollReveal from '../animations/ScrollReveal'
 import { programs, getProgramName, getGradeLabel } from '../../data/programs'
 import { useT } from '../../hooks/useT'
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 
 /**
  * Par où commencer — orientation by the parent's situation, right under the Hero.

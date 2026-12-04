@@ -19,7 +19,7 @@ const EASE = [0.2, 0.8, 0.2, 1]
  * Scroll lock is handled by the parent (Navbar) with the existing
  * position:fixed technique — it must never touch html/body overflow.
  */
-export default function MobileMenu({ open, onClose, links, isHome, triggerRef, id }) {
+export default function MobileMenu({ open, onClose, links, triggerRef, id }) {
   const t = useT()
   const panelRef = useRef(null)
 

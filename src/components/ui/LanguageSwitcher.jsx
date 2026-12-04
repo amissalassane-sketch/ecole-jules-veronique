@@ -1,4 +1,4 @@
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 import { cn } from '../../utils/cn'
 
 /**

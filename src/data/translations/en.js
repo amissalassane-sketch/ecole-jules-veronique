@@ -1,7 +1,21 @@
 const en = {
   meta: {
-    title: 'Jules & Véronique Bilingual School · Kindergarten and primary in Ouèdo, Abomey-Calavi',
-    description: 'French-English bilingual kindergarten and primary school in Ouèdo (Abomey-Calavi), from crèche to Primary 6. Programmes, admissions and 2026-2027 pre-registration.',
+    home: {
+      title: 'Jules & Véronique Bilingual School · Kindergarten and primary in Ouèdo, Abomey-Calavi',
+      description: 'French-English bilingual kindergarten and primary school in Ouèdo (Abomey-Calavi), from crèche to Primary 6. Programmes, admissions and 2026-2027 pre-registration.',
+    },
+    registration: {
+      title: 'Pre-registration · Jules & Véronique Bilingual School',
+      description: 'Pre-register your child in two screens, then send your request to the school on WhatsApp. Crèche, kindergarten and primary in Ouèdo.',
+    },
+    legal: {
+      title: 'Legal notice and privacy · Jules & Véronique Bilingual School',
+      description: 'Publisher, hosting and how the pre-registration form information is handled.',
+    },
+    notFound: {
+      title: 'Page not found · Jules & Véronique Bilingual School',
+      description: 'This page does not exist. Find everything from the home page.',
+    },
   },
   nav: {
     school: 'The school',

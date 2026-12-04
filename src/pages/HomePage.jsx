@@ -1,4 +1,5 @@
 import Navbar from '../components/layout/Navbar'
+import { usePageMeta } from '../hooks/usePageMeta'
 import Footer from '../components/layout/Footer'
 import Hero from '../components/sections/Hero'
 import Paths from '../components/sections/Paths'
@@ -13,6 +14,7 @@ import Contact from '../components/sections/Contact'
 import FinalCTA from '../components/sections/FinalCTA'
 
 export default function HomePage() {
+  usePageMeta('home')
   // Route-level scroll reset is handled once by <ScrollToTop /> in App.jsx.
 
   return (

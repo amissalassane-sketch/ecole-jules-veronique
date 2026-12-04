@@ -1,4 +1,5 @@
 import { useState, useCallback, useMemo, useRef, useEffect } from 'react'
+import { usePageMeta } from '../hooks/usePageMeta'
 import { useSearchParams } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ArrowLeft, ArrowRight, Check, Info, MessageCircle, Phone, RotateCcw } from 'lucide-react'
@@ -13,7 +14,7 @@ import { school } from '../data/school'
 import { waLinkFor, phoneLink } from '../utils/contact'
 import { cn } from '../utils/cn'
 import { useT } from '../hooks/useT'
-import { useLanguage } from '../context/LanguageContext'
+import { useLanguage } from '../context/languageStore'
 
 /**
  * Préinscription — 3 screens (review UX/produit, Nov 2026):
@@ -101,6 +102,7 @@ const TOTAL_STEPS = 3
 const SEND_STEP = 2
 
 export default function RegistrationPage() {
+  usePageMeta('registration')
   const t = useT().registration
   const { language } = useLanguage()
   const [step, setStep] = useState(0)

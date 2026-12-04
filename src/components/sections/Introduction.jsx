@@ -7,7 +7,7 @@ import { schoolPhoto } from '../../data/photos'
 import ScrollReveal from '../animations/ScrollReveal'
 import { school } from '../../data/school'
 import { useT } from '../../hooks/useT'
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 
 /**
  * L'école — DS V2 §08 type S2 "Editorial Split" (blueprint §17 row 2).

@@ -1,4 +1,5 @@
 import Navbar from '../components/layout/Navbar'
+import { usePageMeta } from '../hooks/usePageMeta'
 import Footer from '../components/layout/Footer'
 import { school } from '../data/school'
 import { useT } from '../hooks/useT'
@@ -10,6 +11,7 @@ import { useT } from '../hooks/useT'
  * stored or sent by the site, no cookies, no audience measurement.
  */
 export default function LegalPage() {
+  usePageMeta('legal')
   const t = useT().legal
   return (
     <>

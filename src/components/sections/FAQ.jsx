@@ -4,7 +4,7 @@ import ScrollReveal from '../animations/ScrollReveal'
 import Accordion from '../ui/Accordion'
 import { faqItems } from '../../data/faq'
 import { useT } from '../../hooks/useT'
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 
 /**
  * Questions fréquentes — DS V2 §08 type S8 "Accordion" (blueprint §24 row 8).

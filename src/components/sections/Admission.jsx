@@ -8,7 +8,7 @@ import { pricing } from '../../data/pricing'
 import { admission } from '../../data/admission'
 import { waLinkFor } from '../../utils/contact'
 import { useT } from '../../hooks/useT'
-import { useLanguage } from '../../context/LanguageContext'
+import { useLanguage } from '../../context/languageStore'
 
 /**
  * Admission — DS V2 §08 type S7 "Process Split" (blueprint §24 row 7).

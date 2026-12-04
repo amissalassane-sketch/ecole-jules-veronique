@@ -2,6 +2,8 @@ import { MapPin } from 'lucide-react'
 import Section from '../layout/Section'
 import Eyebrow from '../ui/Eyebrow'
 import Divider from '../ui/Divider'
+import Photo from '../ui/Photo'
+import { schoolPhoto } from '../../data/photos'
 import ScrollReveal from '../animations/ScrollReveal'
 import { school } from '../../data/school'
 import { useT } from '../../hooks/useT'
@@ -32,10 +34,18 @@ export default function Introduction() {
   return (
     <Section id="school" tone="paper" aria-labelledby="school-title">
       <div className="lg:grid lg:grid-cols-12 lg:gap-x-(--grid-gutter) lg:items-start">
-        {/* The photo column returns when the school sends its photos: an empty
-            frame took half a phone screen (mobile review). */}
+        {/* ── Photo (school photo, Dec 2026): 3:2 band on phones so it costs
+            little height, 4:5 portrait beside the text from lg ── */}
+        <ScrollReveal className="lg:col-span-5">
+          <Photo
+            photo={schoolPhoto}
+            sizes="(min-width: 1024px) 40vw, 100vw"
+            className="aspect-[3/2] lg:aspect-[4/5] object-[50%_30%]"
+          />
+        </ScrollReveal>
+
         {/* ── Editorial column ── */}
-        <ScrollReveal className="lg:col-span-10 xl:col-span-9">
+        <ScrollReveal delay={0.08} className="mt-8 lg:mt-0 lg:col-span-7 lg:pl-6 xl:pl-12">
           <Eyebrow>{t.intro.label}</Eyebrow>
           <h2
             id="school-title"

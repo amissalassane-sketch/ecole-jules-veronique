@@ -56,7 +56,7 @@ export default function Hero() {
               {t.hero.lead}
             </p>
 
-            <div className="mt-10 flex flex-col sm:flex-row gap-3">
+            <div id="hero-ctas" className="mt-10 flex flex-col sm:flex-row gap-3">
               <Button variant="primaryOnInk" size="lg" to="/registration" className="w-full sm:w-auto whitespace-nowrap">
                 {t.hero.enroll}
               </Button>

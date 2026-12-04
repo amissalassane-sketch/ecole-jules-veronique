@@ -15,8 +15,8 @@ export const programs = [
     subjects: ['Éveil et activités adaptées à l’âge'],
     subjectsEn: ['Age-appropriate discovery activities'],
     languages: ['Français', 'English'],
-    schedule: 'Lundi–vendredi, 8h00–16h00',
-    scheduleEn: 'Monday–Friday, 8:00 a.m.–4:00 p.m.',
+    schedule: 'Lundi-vendredi, 8h00 à 16h00',
+    scheduleEn: 'Monday-Friday, 8:00 a.m. to 4:00 p.m.',
     objectives: 'Accompagner les premiers apprentissages et l’éveil de l’enfant.',
     objectivesEn: 'Support early learning and each child’s development.',
     image: null,
@@ -35,8 +35,8 @@ export const programs = [
     subjects: ['Toutes les matières en français et en anglais'],
     subjectsEn: ['All subjects in French and English'],
     languages: ['Français', 'English'],
-    schedule: 'Lundi–vendredi, 8h00–16h00',
-    scheduleEn: 'Monday–Friday, 8:00 a.m.–4:00 p.m.',
+    schedule: 'Lundi-vendredi, 8h00 à 16h00',
+    scheduleEn: 'Monday-Friday, 8:00 a.m. to 4:00 p.m.',
     objectives: 'Poser les bases des apprentissages dans les deux langues.',
     objectivesEn: 'Build strong foundations for learning in both languages.',
     image: null,
@@ -55,8 +55,8 @@ export const programs = [
     subjects: ['Toutes les matières en français et en anglais'],
     subjectsEn: ['All subjects in French and English'],
     languages: ['Français', 'English'],
-    schedule: 'Lundi–vendredi, 8h00–16h00',
-    scheduleEn: 'Monday–Friday, 8:00 a.m.–4:00 p.m.',
+    schedule: 'Lundi-vendredi, 8h00 à 16h00',
+    scheduleEn: 'Monday-Friday, 8:00 a.m. to 4:00 p.m.',
     objectives:
       'Préparer les apprenants au CEP béninois et au Common Entrance britannique.',
     objectivesEn:
@@ -68,7 +68,7 @@ export const programs = [
 
 /* One class vocabulary everywhere. The French codes (CI…CM2) are the school's
    own and stay the stored value (form, WhatsApp); English pages show the usage
-   of anglophone West Africa (KG, Primary 1–6) — never the American « Grade ». */
+   of anglophone West Africa (KG, Primary 1-6), never the American « Grade ». */
 const GRADE_EN = {
   'Crèche': 'Crèche',
   Garderie: 'Daycare',
